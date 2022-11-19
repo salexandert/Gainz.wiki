@@ -7,4 +7,5 @@ Choose an asset from the All Asset Stats Table to show sells that need to be lin
 Choose a sell from the Sells table to view it's current and potential links.
 Buys that are currently linked will be shown in the linked table and Buys that can be linked will be shown in the linkable table.
 Choose a single buy or a batch of buys that fully satisify the selected sell and click Link to link!
-![Manual Links](https://user-images.githubusercontent.com/22137756/202873159-d04a3e5d-4d50-47c5-90df-f6a74f047e01.JPG)
+
+![Manual Links](https://user-images.githubusercontent.com/22137756/202873175-d9fdef6b-8348-4ce7-adfe-4adfabc85f4c.JPG)
