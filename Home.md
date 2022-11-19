@@ -2,6 +2,7 @@
 Created For Hodler's Who Need Some Clarity
 
 **GAINZ APP: A CRYPTOCURRENCY COST BASIS TOOL THAT'S OFFLINE AND PRIVATE.**
+
 **GAINZ MISSION STATEMENT: HELP PEOPLE SOLVE THE "I DON'T KNOW WHAT I'VE DONE WITH MY CRYPTO" PROBLEM :-)**
 
 For many of us in the crypto community there comes a day when we are faced with trying to make sense of an exchange csv.
