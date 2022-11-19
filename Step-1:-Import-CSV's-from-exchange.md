@@ -4,3 +4,4 @@ Open CMD for progress on Coinbase Pro Imports as it may take a while to lookup p
 keep coinbase, coinbase pro, kraken, in the filename respecitvly for identification.
 
 Upload one file at a time.
+![Import](https://user-images.githubusercontent.com/22137756/202873577-e9dea542-e25e-4793-bd59-19f23dc1af18.JPG)
