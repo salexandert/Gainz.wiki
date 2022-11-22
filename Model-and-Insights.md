@@ -4,4 +4,5 @@ You could still be hodling that crypto from way back when and not even know it! 
 Use this page to see potential cost basis options.
 ![Model Sell](https://user-images.githubusercontent.com/22137756/202873240-fbb11794-bf61-4999-ac8e-3e77de44fa74.JPG)
 
-<img width="1128" alt="model sell2" src="https://user-images.githubusercontent.com/22137756/203374092-ea67f678-e3b3-4ff7-bcf4-dccf522e7453.png">
+
+<img width="1100" alt="model sell2" src="https://user-images.githubusercontent.com/22137756/203374339-f9e774cf-f923-4980-89f4-f763a23f9e1a.png">
