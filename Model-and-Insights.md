@@ -3,3 +3,5 @@ This page is used to give you insights into how much you paid for your crypto th
 You could still be hodling that crypto from way back when and not even know it! A potential sell might hurt much less knowing it's solidly in the green.
 Use this page to see potential cost basis options.
 ![Model Sell](https://user-images.githubusercontent.com/22137756/202873240-fbb11794-bf61-4999-ac8e-3e77de44fa74.JPG)
+
+<img width="1128" alt="model sell2" src="https://user-images.githubusercontent.com/22137756/203374092-ea67f678-e3b3-4ff7-bcf4-dccf522e7453.png">
