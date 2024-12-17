@@ -21,8 +21,6 @@ Get started by importing transactions then work your way down the left column to
 
 Reports will be exported in excel format for your reference and shareability.
 
-I thank you for your interest and support. Please email admin@cryptogainz.store for questions, comments, or suggestions.
-
 Check out the Tax Guide Provided by Coinbase to determine if you need to pay crypto taxes.
 https://www.coinbase.com/learn/tips-and-tutorials
 
