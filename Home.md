@@ -25,7 +25,7 @@ https://github.com/salexandert/Gainz/releases/latest
 1. [[Step 1: Import CSV's from exchange]]
 2. [[Step 2: Add and Manage Transactions]]
 3. [[Step 3: Manually Add and Manage Links]]
-4. [[Step 4: HODL and Accounting]]
+4. [[Step 4: Holdings and Accounting]]
 5. [[Step 5: Auto Link]]
 6. [[Step 6: Export to Excel]]
 
@@ -34,7 +34,7 @@ https://github.com/salexandert/Gainz/releases/latest
 - Importing exchange CSVs from sources such as Coinbase, Coinbase Pro, Kraken, and Cash App.
 - Linking taxable crypto sells to earlier buy lots.
 - Producing Form 8949-style rows and totals from linked lots.
-- Reconciling declared current HODL against imported activity.
+- Reconciling declared current holdings against imported activity.
 - Building an audit packet with source manifests, hashes, import warnings, holdings reconciliation, and methodology notes.
 
 ## Important Limit

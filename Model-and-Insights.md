@@ -1,9 +1,5 @@
-This page is used to give you insights into how much you paid for your crypto that you are currently hodling.
+This page gives you insight into how much you paid for crypto you currently hold.
 
-You could still be hodling that crypto from way back when and not even know it! A potential sell might hurt much less knowing it's solidly in the green.
-Use this page to see potential cost basis options.
-![Model Sell](https://user-images.githubusercontent.com/22137756/202873240-fbb11794-bf61-4999-ac8e-3e77de44fa74.JPG)
+You may still be holding crypto from older acquisition lots without realizing it. A potential sell can feel very different when you can see whether the available lots are already solidly in the green.
 
-
-
-![Model sell 3](https://user-images.githubusercontent.com/22137756/203374591-4bd0cbc6-e8ea-4d5d-a3ad-e3c858aab2d3.JPG)
+Use this page to inspect potential cost-basis options before making a sale decision.

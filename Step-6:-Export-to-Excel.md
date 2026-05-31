@@ -14,7 +14,7 @@ Before exporting, review the **Audit Readiness** panel. It summarizes whether th
 Watch for:
 
 - Unlinked sales.
-- Missing declared HODL.
+- Missing declared holdings.
 - Holdings mismatches.
 - Import warnings.
 - Empty Form 8949 rows.
