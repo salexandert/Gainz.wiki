@@ -1,27 +1,56 @@
-# Welcome to the Gainz wiki!
-Created For Hodler's Who Need Some Clarity
+# Welcome to the Gainz Wiki
 
-**GAINZ APP: A CRYPTOCURRENCY COST BASIS TOOL THAT'S OFFLINE AND PRIVATE.**
+Gainz is a local-first crypto tax audit packet and cost-basis reconciliation tool.
 
-**GAINZ MISSION STATEMENT: HELP PEOPLE SOLVE THE "I DON'T KNOW WHAT I'VE DONE WITH MY CRYPTO" PROBLEM :-)**
+It helps people import exchange CSVs, link taxable sells to earlier buys, review current holdings, surface unresolved transfers, and generate documentation that can be reviewed with a qualified tax professional.
 
-For many of us in the crypto community there comes a day when we are faced with trying to make sense of an exchange csv.
-These come from places like Coinbase, CashApp, Kraken, pretty much anyplace you've bought or sold crypto.
+Gainz is designed around one principle: your crypto tax history should not need to become hosted data just so you can understand it.
 
-These CSVs consist of buys, sells, sends, and receives that likely don't tell the whole story for the purpose of finding taxable events and associated cost basis.
-This can seem nearly impossible to figure out without some help.
+## Current Product Direction
 
-One option is to use a service like Cointracker where you upload your CSVs or connect the service to all your accounts giving the 3rd party potentially sensitive information.
+Gainz is moving toward a two-part public product:
 
-Gainz was made to be used offline and disconnected from the internet, so you can connect all the dots and work with scenarios that meet your needs without sacrificing privacy.
+1. A downloadable local Windows app that runs on your computer.
+2. A public website for downloads, documentation, support, and optional payments.
 
-Gainz will import exchange transactions CSV(s) then guide you though some common scenarios to provide clarity and insights into your crypto holdings and associated gains or losses.
+The app should remain local-first. The website should explain the product, host docs, link to GitHub releases, and accept support or purchase payments without storing user transaction data.
 
-Get started by importing transactions then work your way down the left column to export.
+## Download
 
-Reports will be exported in excel format for your reference and shareability.
+Latest Windows build:
 
-Check out the Tax Guide Provided by Coinbase to determine if you need to pay crypto taxes.
-https://www.coinbase.com/learn/tips-and-tutorials
+https://github.com/salexandert/Gainz/releases/latest/download/Gainz-Windows.zip
 
-Gainz, Does not provide Legal, Financial, or Tax Advice. Please consult with your certified advisor(s) to validate results.
+Checksum:
+
+https://github.com/salexandert/Gainz/releases/latest/download/Gainz-Windows.zip.sha256
+
+Release page:
+
+https://github.com/salexandert/Gainz/releases/latest
+
+## What Gainz Helps With
+
+- Importing exchange CSVs from sources such as Coinbase, Coinbase Pro, Kraken, and Cash App.
+- Linking taxable crypto sells to earlier buy lots.
+- Producing Form 8949-style rows and totals from linked lots.
+- Reconciling declared current HODL against imported activity.
+- Building an audit packet with source manifests, hashes, import warnings, holdings reconciliation, and methodology notes.
+
+## Suggested Public Website Stack
+
+Recommended first setup:
+
+- Cloudflare Pages for the public site at `cryptogainz.store`.
+- Stripe Payment Links for donations, support payments, or simple paid access links.
+- GitHub Releases for downloadable builds and checksums.
+
+Alternative for paid digital downloads later:
+
+- Lemon Squeezy if we want a merchant-of-record flow for global digital sales tax and checkout administration.
+
+See [[Website and Payments]] for the setup plan.
+
+## Important Limit
+
+Gainz is documentation support. It is not tax, legal, or financial advice. Always review outputs with a qualified tax professional before filing.
