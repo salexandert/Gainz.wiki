@@ -1,22 +1,40 @@
-Use this page to find and resolve common discrepancies in your data.
+# Step 4: HODL and Accounting
 
-Gainz uses Universal Wallet for accounting.
-This means it does not matter where the crypto resides, sells can be linked to buys even if there was no transfer between wallets. This greatly simplifies cost basis calculation bypassing the need to import all xpubs, addresses, and transactions mapping the movement of coins overtime. We only are interested in taxable events. By importing exchange csv’s and entering in known off exchange occurrences (like that time you used shapeshift to convert ETH to BTC) we can make a best effort cost basis calculation. We are attempting to determine transactions not entered into Gainz. Did you buy, sell, convert, gift, lose your coins? Gainz uses the data entered, including HODL (if provided) to true up discrepancies.
+Use **HODL & Accounting** to walk through current holdings reconciliation asset by asset.
 
-All conversion operations are saved for reference and exportation.
+This page helps answer: does the activity imported into Gainz explain what you currently hold?
 
+## What To Enter
 
+For each asset, enter your current declared HODL: the amount you currently hold across wallets and exchanges.
 
-![acct1](https://user-images.githubusercontent.com/22137756/203147555-d660cf21-f1a4-4daa-9449-2660a8d601eb.JPG)
+Gainz compares that value against imported activity and linked basis data.
 
-![acct2](https://user-images.githubusercontent.com/22137756/203147571-d4560326-7a4e-4ea8-b855-294697c98b20.JPG)
+## Key Reconciliation Values
 
-![acct3](https://user-images.githubusercontent.com/22137756/203147585-7392f53d-f369-4f48-b359-fc7b05762732.JPG)
+- **Expected From Buys/Sells Only**: what should remain if buys and sells were the whole story.
+- **Imported Net After Transfers**: buys plus receives minus sells minus sends.
+- **Declared HODL**: what you say you actually hold now.
 
-![acct4](https://user-images.githubusercontent.com/22137756/203147613-9e10eaf9-f420-42ed-bb78-53f6e59eb4f1.JPG)
+These are different concepts. A mismatch does not always mean the tax result is wrong, but it means the history needs review.
 
-![acct5](https://user-images.githubusercontent.com/22137756/203147648-f434f4bc-ddcb-4775-aeb2-130235f994c2.JPG)
+## Statuses
 
+- **Matched**: declared HODL lines up with imported activity.
+- **Needs declared HODL**: Gainz needs your current holding amount for that asset.
+- **Mismatch**: declared HODL and imported activity do not agree.
+- **Unlinked sales**: taxable sells still need basis links.
 
+## What To Look For
 
+If expected holdings are too high, look for missing sells, disposals, losses, or sends that should be classified differently.
 
+If expected holdings are too low, look for missing buys, income, gifts, receives with basis, or external acquisitions.
+
+## Current Lots
+
+After HODL is declared, Gainz can estimate current lots that support remaining holdings. This helps explain what you still hold, when it was acquired, and what basis may remain.
+
+## Next Step
+
+Resolve HODL gaps and mismatches before relying on exports or audit packets.

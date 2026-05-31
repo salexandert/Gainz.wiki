@@ -1,6 +1,47 @@
-Use this page to export all data to a human readable excel. Sheets for 8949 Short/Long by year along with many others are included.
+# Step 6: Export To Excel And Audit Packet
 
-![Exportsc](https://user-images.githubusercontent.com/22137756/202873320-0f73d2f5-4a6b-44c7-8618-96f1a27b99a5.JPG)
+Use **Export** after imports, links, and current holdings reconciliation have been reviewed.
 
-![Export](https://user-images.githubusercontent.com/22137756/202873288-39ecfc55-3d15-45a6-bfce-0801e182d84c.JPG)
+Gainz now has two main output paths:
 
+- Excel workbook export.
+- Audit packet generation.
+
+## Audit Readiness
+
+Before exporting, review the **Audit Readiness** panel. It summarizes whether the packet is ready enough to rely on.
+
+Watch for:
+
+- Unlinked sales.
+- Missing declared HODL.
+- Holdings mismatches.
+- Import warnings.
+- Empty Form 8949 rows.
+
+If the status is not ready, follow the listed blockers before using the packet for review.
+
+## Excel Export
+
+The Excel workbook includes transaction history, stats, links, sales, and Form 8949-style sheets.
+
+Form 8949 rows are generated from links between sells and buy lots. If links are missing, 8949 output will be incomplete.
+
+## Audit Packet
+
+The audit packet is a documentation bundle for review. It can include:
+
+- Excel workbook.
+- Form 8949 short-term detail CSV.
+- Form 8949 long-term detail CSV.
+- Form 8949 totals CSV and JSON.
+- Holdings reconciliation CSV.
+- Current holdings lots CSV.
+- Import warnings CSV.
+- Source file manifest.
+- SHA-256 hashes.
+- Methodology memo.
+
+## Final Review
+
+Gainz is documentation support, not tax advice. Review exports yourself and with a qualified tax professional before filing.

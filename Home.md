@@ -6,15 +6,6 @@ It helps people import exchange CSVs, link taxable sells to earlier buys, review
 
 Gainz is designed around one principle: your crypto tax history should not need to become hosted data just so you can understand it.
 
-## Current Product Direction
-
-Gainz is moving toward a two-part public product:
-
-1. A downloadable local Windows app that runs on your computer.
-2. A public website for downloads, documentation, support, and optional payments.
-
-The app should remain local-first. The website should explain the product, host docs, link to GitHub releases, and accept support or purchase payments without storing user transaction data.
-
 ## Download
 
 Latest Windows build:
@@ -29,6 +20,15 @@ Release page:
 
 https://github.com/salexandert/Gainz/releases/latest
 
+## Current Workflow
+
+1. [[Step 1: Import CSV's from exchange]]
+2. [[Step 2: Add and Manage Transactions]]
+3. [[Step 3: Manually Add and Manage Links]]
+4. [[Step 4: HODL and Accounting]]
+5. [[Step 5: Auto Link]]
+6. [[Step 6: Export to Excel]]
+
 ## What Gainz Helps With
 
 - Importing exchange CSVs from sources such as Coinbase, Coinbase Pro, Kraken, and Cash App.
@@ -36,20 +36,6 @@ https://github.com/salexandert/Gainz/releases/latest
 - Producing Form 8949-style rows and totals from linked lots.
 - Reconciling declared current HODL against imported activity.
 - Building an audit packet with source manifests, hashes, import warnings, holdings reconciliation, and methodology notes.
-
-## Suggested Public Website Stack
-
-Recommended first setup:
-
-- Cloudflare Pages for the public site at `cryptogainz.store`.
-- Stripe Payment Links for donations, support payments, or simple paid access links.
-- GitHub Releases for downloadable builds and checksums.
-
-Alternative for paid digital downloads later:
-
-- Lemon Squeezy if we want a merchant-of-record flow for global digital sales tax and checkout administration.
-
-See [[Website and Payments]] for the setup plan.
 
 ## Important Limit
 

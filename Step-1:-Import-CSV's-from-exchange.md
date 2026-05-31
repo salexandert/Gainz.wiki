@@ -1,7 +1,34 @@
-Drag and Drop exchange CSV's into the upload area below. Currently Coinbase and Cashapp formats are supported.
-Transaction type of Convert will be imported as a sell @ USD Spot price at transaction and a buy @ USD Total (inclusive of fees)
-Open CMD for progress on Coinbase Pro Imports as it may take a while to lookup prices from coinbase API.
-keep coinbase, coinbase pro, kraken, in the filename respecitvly for identification.
+# Step 1: Import CSVs From Exchanges
 
-Upload one file at a time.
-![Import](https://user-images.githubusercontent.com/22137756/202873577-e9dea542-e25e-4793-bd59-19f23dc1af18.JPG)
+Start Gainz with the desktop launcher or from source, then open **Import Transactions**.
+
+Upload one file at a time. After each upload, Gainz reports how many rows were imported, skipped, duplicated, or warned. Import warnings are important because they also surface later on **Stats & Charts** and in audit packets.
+
+## Supported Import Paths
+
+Gainz currently supports these workflows:
+
+- Cash App CSV exports.
+- Coinbase CSV exports.
+- Coinbase Convert rows, imported as paired disposal/acquisition evidence when recognized.
+- Coinbase Pro / GDAX fills.
+- Kraken/custom imports through the template workflow.
+- Manual transaction entry for activity that does not appear in a CSV.
+
+File names help Gainz detect the parser. Use names that include terms such as `cash_app`, `coinbase`, `coinbase_pro`, `gdax`, or `kraken`.
+
+## Recommended First Pass
+
+1. Keep the original exchange files unchanged.
+2. Upload one CSV at a time.
+3. Read the import result after each upload.
+4. If rows are skipped or warned, note the source file and review those rows before relying on outputs.
+5. Open **Stats & Charts** to confirm assets, warnings, and unlinked sales.
+
+## Demo Data
+
+The repository includes safe synthetic files in `demo_data/`. Use these first if you want to learn the workflow without using private tax data.
+
+## Next Step
+
+After importing, go to **Auto Link** or **Add and Manage Transactions** depending on whether the imported data already contains the buys, sells, sends, and receives you expect.
