@@ -22,6 +22,7 @@ Use these public guides when you want to move from exchange CSVs to reviewable c
 - [Crypto Tax Reconciliation Guides](https://cryptogainz.store/guides/)
 - [Current Crypto Holdings Reconciliation](https://cryptogainz.store/guides/current-holdings-reconciliation/)
 - [Local Crypto Tax Software For Private Tax Data](https://cryptogainz.store/guides/local-crypto-tax-software/)
+- [Reset Your Local Gainz Password](https://cryptogainz.store/guides/local-password-reset/)
 - [Synthetic Crypto Audit Packet Sample](https://cryptogainz.store/guides/sample-crypto-audit-packet/)
 - [What To Give Your CPA For Crypto CSV Reconciliation](https://cryptogainz.store/guides/crypto-cpa-checklist/)
 
