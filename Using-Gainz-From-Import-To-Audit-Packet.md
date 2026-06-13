@@ -27,7 +27,7 @@ On first run, Gainz asks you to create a local admin account in the browser. The
 
 If you forget the local password, use **Reset Password** in the launcher. The local password gates the browser UI; it does not encrypt imported CSVs, XLSX saves, exports, or audit packets. See [Reset Your Local Gainz Password](https://cryptogainz.store/guides/local-password-reset/).
 
-![Gainz home page after opening the local app](https://cryptogainz.store/assets/screenshots/gainz-home.png)
+![Gainz home page after opening the local app](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-home.png)
 
 ## 2. Import Transaction Files
 
@@ -52,7 +52,7 @@ Gainz also recognizes common column-name variations. For example, headers like `
 
 If a CSV is missing known buys or sells, use **Add Manual Transactions** on the same page. Enter as many rows as needed, leave unused rows blank, and submit the batch. Gainz saves the batch as one revision with source `Gainz App Manual Add`.
 
-![Gainz manual transaction batch entry table](https://cryptogainz.store/assets/screenshots/gainz-manual-batch-entry.png)
+![Gainz manual transaction batch entry table](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-manual-batch-entry.png)
 
 For a safe test run, upload:
 
@@ -62,7 +62,7 @@ demo_data/coinbase_sample.csv
 demo_data/coinbase_convert_sample.csv
 ```
 
-![Gainz Import and Manage Data page](https://cryptogainz.store/assets/screenshots/gainz-import-manage-data.png)
+![Gainz Import and Manage Data page](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-import-manage-data.png)
 
 ## 3. Check Stats And Warnings
 
@@ -80,7 +80,7 @@ Watch these values:
 
 If sells exist and links are missing, Gainz will show `Not ready`. That is expected before auto-linking.
 
-![Gainz Stats and Charts review page](https://cryptogainz.store/assets/screenshots/gainz-stats-charts.png)
+![Gainz Stats and Charts review page](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-stats-charts.png)
 
 ## 4. Link Sells To Earlier Buys
 
@@ -125,7 +125,7 @@ Use **Transfer Classification Review** for the selected asset. It shows send and
 
 Keep owner transfers as transfers. Record a documented disposal or basis-supported acquisition only when source records support it.
 
-![Gainz Holdings and Accounting walkthrough](https://cryptogainz.store/assets/screenshots/gainz-holdings-accounting.png)
+![Gainz Holdings and Accounting walkthrough](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-holdings-accounting.png)
 
 ## 6. Review Current Lots
 
@@ -158,7 +158,7 @@ The **Audit Packet Review Status** panel summarizes whether the packet is ready 
 
 If the status is `Not ready`, review the listed blockers before using the packet.
 
-![Gainz Export audit readiness panel](https://cryptogainz.store/assets/screenshots/gainz-export-audit-readiness.png)
+![Gainz Export audit readiness panel](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-export-audit-readiness.png)
 
 ## 8. Generate Outputs
 
