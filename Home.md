@@ -79,6 +79,7 @@ The export page summarizes packet readiness before generating review files.
 - [Reset Your Local Gainz Password](https://cryptogainz.store/guides/local-password-reset/)
 - [Synthetic Crypto Audit Packet Sample](https://cryptogainz.store/guides/sample-crypto-audit-packet/)
 - [What To Give Your CPA For Crypto CSV Reconciliation](https://cryptogainz.store/guides/crypto-cpa-checklist/)
+- [Windows SmartScreen Warning For Gainz](https://cryptogainz.store/guides/windows-smartscreen/)
 
 ## Important
 

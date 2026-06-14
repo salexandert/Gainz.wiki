@@ -25,6 +25,7 @@ Use these public guides when you want to move from exchange CSVs to reviewable c
 - [Reset Your Local Gainz Password](https://cryptogainz.store/guides/local-password-reset/)
 - [Synthetic Crypto Audit Packet Sample](https://cryptogainz.store/guides/sample-crypto-audit-packet/)
 - [What To Give Your CPA For Crypto CSV Reconciliation](https://cryptogainz.store/guides/crypto-cpa-checklist/)
+- [Windows SmartScreen Warning For Gainz](https://cryptogainz.store/guides/windows-smartscreen/)
 
 ## Useful Screenshots
 
