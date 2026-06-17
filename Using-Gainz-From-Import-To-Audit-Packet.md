@@ -7,7 +7,7 @@ This walkthrough shows the intended end-to-end Gainz workflow. Use the demo CSVs
 
 Gainz runs locally. Imported files, generated saves, exports, and audit packets stay on your computer unless you choose to share them.
 
-If cost basis is new to you, start with the [crypto cost basis learning path](https://cryptogainz.store/guides/crypto-cost-basis-learning/), then return here for the click-by-click Gainz flow.
+If cost basis is new to you, start with the [crypto cost basis learning path](https://github.com/salexandert/Gainz/blob/main/docs/guides/crypto-cost-basis-learning.md), then return here for the click-by-click Gainz flow.
 
 ## 1. Start Gainz
 
@@ -25,7 +25,7 @@ http://127.0.0.1:5000/
 
 On first run, Gainz asks you to create a local admin account in the browser. The password is hashed into the local database and is not written to a plaintext credentials file.
 
-If you forget the local password, use **Reset Password** in the launcher. The local password gates the browser UI; it does not encrypt imported CSVs, XLSX saves, exports, or audit packets. See [Reset Your Local Gainz Password](https://cryptogainz.store/guides/local-password-reset/).
+If you forget the local password, use **Reset Password** in the launcher. The local password gates the browser UI; it does not encrypt imported CSVs, XLSX saves, exports, or audit packets. See [Reset Your Local Gainz Password](https://github.com/salexandert/Gainz/blob/main/docs/guides/local-password-reset.md).
 
 ## 2. Use The Reconciliation Dashboard
 

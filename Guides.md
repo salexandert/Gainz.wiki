@@ -9,23 +9,23 @@ Use these public guides when you want to move from exchange CSVs to reviewable c
 
 - [[Using Gainz From Import To Audit Packet|Using-Gainz-From-Import-To-Audit-Packet]]
 - [Download Gainz](https://cryptogainz.store/download/)
-- [How Gainz Calculates Basis](https://cryptogainz.store/how-gainz-calculates-basis/)
+- [How Gainz Calculates Basis](https://github.com/salexandert/Gainz/blob/main/docs/how-gainz-calculates-basis.md)
 
 ## Public Guides
 
-- [Cash App Bitcoin Tax CSV Guide](https://cryptogainz.store/guides/cash-app-bitcoin-tax-csv/)
-- [Coinbase Convert Crypto Tax Guide](https://cryptogainz.store/guides/coinbase-convert-crypto-tax/)
-- [Coinbase Crypto Tax CSV Import Guide](https://cryptogainz.store/guides/coinbase-crypto-tax-csv/)
-- [Coinbase Missing Cost Basis Troubleshooting](https://cryptogainz.store/guides/coinbase-missing-cost-basis/)
-- [Crypto Cost Basis Learning Path](https://cryptogainz.store/guides/crypto-cost-basis-learning/)
-- [Crypto Form 8949 Audit Packet Guide](https://cryptogainz.store/guides/crypto-form-8949-audit-packet/)
-- [Crypto Tax Reconciliation Guides](https://cryptogainz.store/guides/)
-- [Current Crypto Holdings Reconciliation](https://cryptogainz.store/guides/current-holdings-reconciliation/)
-- [Local Crypto Tax Software For Private Tax Data](https://cryptogainz.store/guides/local-crypto-tax-software/)
-- [Reset Your Local Gainz Password](https://cryptogainz.store/guides/local-password-reset/)
-- [Synthetic Crypto Audit Packet Sample](https://cryptogainz.store/guides/sample-crypto-audit-packet/)
-- [What To Give Your CPA For Crypto CSV Reconciliation](https://cryptogainz.store/guides/crypto-cpa-checklist/)
-- [Windows SmartScreen Warning For Gainz](https://cryptogainz.store/guides/windows-smartscreen/)
+- [Cash App Bitcoin Tax CSV Guide](https://github.com/salexandert/Gainz/blob/main/docs/guides/cash-app-bitcoin-tax-csv.md)
+- [Coinbase Convert Crypto Tax Guide](https://github.com/salexandert/Gainz/blob/main/docs/guides/coinbase-convert-crypto-tax.md)
+- [Coinbase Crypto Tax CSV Import Guide](https://github.com/salexandert/Gainz/blob/main/docs/guides/coinbase-crypto-tax-csv.md)
+- [Coinbase Missing Cost Basis Troubleshooting](https://github.com/salexandert/Gainz/blob/main/docs/guides/coinbase-missing-cost-basis.md)
+- [Crypto Cost Basis Learning Path](https://github.com/salexandert/Gainz/blob/main/docs/guides/crypto-cost-basis-learning.md)
+- [Crypto Form 8949 Audit Packet Guide](https://github.com/salexandert/Gainz/blob/main/docs/guides/crypto-form-8949-audit-packet.md)
+- [Crypto Tax Reconciliation Guides](https://github.com/salexandert/Gainz/blob/main/docs/guides/index.md)
+- [Current Crypto Holdings Reconciliation](https://github.com/salexandert/Gainz/blob/main/docs/guides/current-holdings-reconciliation.md)
+- [Local Crypto Tax Software For Private Tax Data](https://github.com/salexandert/Gainz/blob/main/docs/guides/local-crypto-tax-software.md)
+- [Reset Your Local Gainz Password](https://github.com/salexandert/Gainz/blob/main/docs/guides/local-password-reset.md)
+- [Synthetic Crypto Audit Packet Sample](https://github.com/salexandert/Gainz/blob/main/docs/guides/sample-crypto-audit-packet.md)
+- [What To Give Your CPA For Crypto CSV Reconciliation](https://github.com/salexandert/Gainz/blob/main/docs/guides/crypto-cpa-checklist.md)
+- [Windows SmartScreen Warning For Gainz](https://github.com/salexandert/Gainz/blob/main/docs/guides/windows-smartscreen.md)
 
 ## Useful Screenshots
 
