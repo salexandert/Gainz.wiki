@@ -3,14 +3,14 @@
 <!-- Generated page: Home.md -->
 # Gainz Wiki
 
-Gainz is a local-first crypto tax review and audit-packet tool. The public documentation is maintained in the main repository under `docs/`, published to the website, and mirrored here as generated wiki pages.
+Gainz is a private offline crypto tax review and audit-packet tool. The public documentation is maintained in the main repository under `docs/`, published to the website, and mirrored here as generated wiki pages.
 
 - Public website and docs: <https://cryptogainz.store>
 - Main repository: <https://github.com/salexandert/Gainz>
 - Detailed walkthrough: [[Using Gainz From Import To Audit Packet|Using-Gainz-From-Import-To-Audit-Packet]]
 - Guide index: [[Guides|Guides]]
 - Documentation update flow: [[Docs And Website Publishing|Docs-And-Website-Publishing]]
-- Current documented version: `0.2.11`
+- Current documented version: `0.2.12`
 
 ## Start Here
 
@@ -75,7 +75,8 @@ Reports and Export summarizes readiness, output location, file generation, and c
 - [Crypto Form 8949 Audit Packet Guide](https://github.com/salexandert/Gainz/blob/main/docs/guides/crypto-form-8949-audit-packet.md)
 - [Crypto Tax Reconciliation Guides](https://github.com/salexandert/Gainz/blob/main/docs/guides/index.md)
 - [Current Crypto Holdings Reconciliation](https://github.com/salexandert/Gainz/blob/main/docs/guides/current-holdings-reconciliation.md)
-- [Local Crypto Tax Software For Private Tax Data](https://github.com/salexandert/Gainz/blob/main/docs/guides/local-crypto-tax-software.md)
+- [Offline Crypto Tax Software For Private Tax Data](https://github.com/salexandert/Gainz/blob/main/docs/guides/local-crypto-tax-software.md)
+- [Offline Privacy And Evidence Handling](https://github.com/salexandert/Gainz/blob/main/docs/guides/offline-privacy-and-network-transparency.md)
 - [Reset Your Local Gainz Password](https://github.com/salexandert/Gainz/blob/main/docs/guides/local-password-reset.md)
 - [Synthetic Crypto Audit Packet Sample](https://github.com/salexandert/Gainz/blob/main/docs/guides/sample-crypto-audit-packet.md)
 - [What To Give Your CPA For Crypto CSV Reconciliation](https://github.com/salexandert/Gainz/blob/main/docs/guides/crypto-cpa-checklist.md)
