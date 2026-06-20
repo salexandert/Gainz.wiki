@@ -23,11 +23,11 @@ Gainz is a private offline crypto tax review and audit-packet tool. The public d
 
 These screenshots use synthetic demo data only and are safe for public documentation.
 
-### Reconciliation Dashboard
+### Guided Reconciliation
 
-![Reconciliation Dashboard](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-home.png)
+![Guided Reconciliation](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-home.png)
 
-Dashboard shows the readiness summary, next action, and review queue.
+Dashboard opens a numbered staged flow with the current task first and detailed counts collapsed by default.
 
 ### Import
 

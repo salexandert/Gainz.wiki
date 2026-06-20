@@ -30,11 +30,11 @@ Use these public guides when you want to move from exchange CSVs to reviewable c
 
 ## Useful Screenshots
 
-### Reconciliation Dashboard
+### Guided Reconciliation
 
-![Reconciliation Dashboard](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-home.png)
+![Guided Reconciliation](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-home.png)
 
-Dashboard shows the readiness summary, next action, and review queue.
+Dashboard opens a numbered staged flow with the current task first and detailed counts collapsed by default.
 
 ### Import
 
