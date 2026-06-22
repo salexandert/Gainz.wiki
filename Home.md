@@ -10,7 +10,7 @@ Gainz is a private offline crypto tax review and audit-packet tool. The public d
 - Detailed walkthrough: [[Using Gainz From Import To Audit Packet|Using-Gainz-From-Import-To-Audit-Packet]]
 - Guide index: [[Guides|Guides]]
 - Documentation update flow: [[Docs And Website Publishing|Docs-And-Website-Publishing]]
-- Current documented version: `0.2.19`
+- Current documented version: `0.2.20`
 
 ## Start Here
 
