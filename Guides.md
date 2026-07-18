@@ -40,25 +40,25 @@ Dashboard opens a numbered staged flow with the current task first and detailed 
 
 ![Import](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-import-manage-data.png)
 
-Import source CSVs, try demo data, add manual batches, review data sources, and inspect revisions.
+Confirm how Gainz interpreted quantity, source gross value, fees, and total cost or net proceeds before continuing.
 
-### Manual batch entry
+### Reconcile
 
-![Manual batch entry](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-manual-batch-entry.png)
+![Reconcile](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-holdings-accounting.png)
 
-Manual rows let users enter known buys or sells that were not present in imported CSV files.
+Work one holdings or missing-basis gap at a time with numbered steps and a plain-language explanation.
 
-### Reconcile holdings
+### Professional treatment preview
 
-![Reconcile holdings](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-holdings-accounting.png)
+![Professional treatment preview](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-professional-resolution-preview.png)
 
-Current holdings reconciliation helps users compare declared holdings against imported activity.
+Review source gross value, allocated fee, net proceeds, and exact before/after Form 8949 impact before applying a reversible treatment.
 
-### Advanced stats and charts
+### Reports and Export readiness
 
-![Advanced stats and charts](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-stats-charts.png)
+![Reports and Export readiness](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-export-audit-readiness.png)
 
-Stats and Charts remains available for deeper asset-level inspection after Dashboard identifies what to review.
+Reports and Export summarizes readiness, output location, file generation, and collapsed review details.
 
 ## Privacy Note
 

@@ -7,13 +7,14 @@ This page describes the public documentation flow after a product update. It exi
 
 ## Source Of Truth
 
-Update `docs/` first. The website is built from `docs/`, and this wiki is generated from the same Markdown and screenshots.
+Update `docs/` first for product documentation. This wiki is generated from the same Markdown and synthetic screenshots. The public website remains in the separate `Gainz-Website` repository and syncs versioned public assets from the app repository.
 
 Main places to update:
 
 - `docs/user-walkthrough.md` for click-by-click workflow changes.
 - `docs/download.md` for launcher, packaging, and first-run changes.
 - `docs/how-gainz-calculates-basis.md` for basis methodology changes.
+- `docs/importer-coverage.md` for native/mapped importer economics and limitations.
 - `docs/guides/*.md` for focused import, holdings, audit packet, CPA, and troubleshooting guides.
 - `docs/assets/screenshots/` for synthetic screenshots that are safe to publish.
 - `README.md` when a change affects the GitHub landing page.
@@ -40,7 +41,9 @@ git diff --check
 
 ## Automation
 
-- Netlify builds the public website from `docs/` and publishes it at <https://cryptogainz.store>.
+- Netlify publishes the separate `Gainz-Website` repository at <https://cryptogainz.store>.
+- `.github/workflows/sync-website.yml` dispatches the separate website sync after version, docs, screenshot, or sample-output changes.
+- The website sync copies synthetic screenshots and sample downloads, validates sample version/checksum metadata, and updates release text.
 - `.github/workflows/pages.yml` is a docs build check, not a GitHub Pages deploy.
 - `.github/workflows/sync-wiki.yml` regenerates the wiki pages from `docs/`, removes stale wiki-only pages, and pushes the generated wiki.
 - The wiki should not be manually edited for product docs. Manual edits will be overwritten by the next sync.

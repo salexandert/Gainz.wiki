@@ -10,13 +10,14 @@ Gainz is a private offline crypto tax review and audit-packet tool. The public d
 - Detailed walkthrough: [[Using Gainz From Import To Audit Packet|Using-Gainz-From-Import-To-Audit-Packet]]
 - Guide index: [[Guides|Guides]]
 - Documentation update flow: [[Docs And Website Publishing|Docs-And-Website-Publishing]]
-- Current documented version: `0.2.42`
+- Current documented version: `0.2.43`
 
 ## Start Here
 
 - [Download Gainz](https://cryptogainz.store/download/)
 - [[Using Gainz From Import To Audit Packet|Using-Gainz-From-Import-To-Audit-Packet]]
 - [How Gainz Calculates Basis](https://github.com/salexandert/Gainz/blob/main/docs/how-gainz-calculates-basis.md)
+- [Importer Coverage And Economic Fields](https://github.com/salexandert/Gainz/blob/main/docs/importer-coverage.md)
 - [Support Gainz](https://cryptogainz.store/#donate)
 
 ## Visual Product Walkthrough
@@ -33,31 +34,19 @@ Dashboard opens a numbered staged flow with the current task first and detailed 
 
 ![Import](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-import-manage-data.png)
 
-Import source CSVs, try demo data, add manual batches, review data sources, and inspect revisions.
+Confirm how Gainz interpreted quantity, source gross value, fees, and total cost or net proceeds before continuing.
 
-### Manual batch entry
+### Reconcile
 
-![Manual batch entry](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-manual-batch-entry.png)
+![Reconcile](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-holdings-accounting.png)
 
-Manual rows let users enter known buys or sells that were not present in imported CSV files.
+Work one holdings or missing-basis gap at a time with numbered steps and a plain-language explanation.
 
-### Reconcile holdings
+### Professional treatment preview
 
-![Reconcile holdings](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-holdings-accounting.png)
+![Professional treatment preview](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-professional-resolution-preview.png)
 
-Current holdings reconciliation helps users compare declared holdings against imported activity.
-
-### Advanced stats and charts
-
-![Advanced stats and charts](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-stats-charts.png)
-
-Stats and Charts remains available for deeper asset-level inspection after Dashboard identifies what to review.
-
-### Model a sale
-
-![Model a sale](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-model-sell.png)
-
-Model Sell estimates proceeds, basis, and gain or loss for a hypothetical sale.
+Review source gross value, allocated fee, net proceeds, and exact before/after Form 8949 impact before applying a reversible treatment.
 
 ### Reports and Export readiness
 
