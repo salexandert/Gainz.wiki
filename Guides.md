@@ -23,7 +23,7 @@ Use these public guides when you want to move from exchange CSVs to reviewable c
 - [Current Crypto Holdings Reconciliation](https://github.com/salexandert/Gainz/blob/main/docs/guides/current-holdings-reconciliation.md)
 - [Offline Crypto Tax Software For Private Tax Data](https://github.com/salexandert/Gainz/blob/main/docs/guides/local-crypto-tax-software.md)
 - [Offline Privacy And Evidence Handling](https://github.com/salexandert/Gainz/blob/main/docs/guides/offline-privacy-and-network-transparency.md)
-- [Reset Your Local Gainz Password](https://github.com/salexandert/Gainz/blob/main/docs/guides/local-password-reset.md)
+- [Reset Your Local Gainz Login](https://github.com/salexandert/Gainz/blob/main/docs/guides/local-password-reset.md)
 - [Synthetic Crypto Audit Packet Sample](https://github.com/salexandert/Gainz/blob/main/docs/guides/sample-crypto-audit-packet.md)
 - [What To Give Your CPA For Crypto CSV Reconciliation](https://github.com/salexandert/Gainz/blob/main/docs/guides/crypto-cpa-checklist.md)
 - [Windows SmartScreen Warning For Gainz](https://github.com/salexandert/Gainz/blob/main/docs/guides/windows-smartscreen.md)
