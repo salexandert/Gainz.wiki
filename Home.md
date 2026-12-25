@@ -7,7 +7,7 @@ BasisTrace is a private offline crypto tax review and audit-packet tool. The pub
 
 - Public website and docs: <https://basistrace.app>
 - Main repository: <https://github.com/salexandert/Gainz>
-- Detailed walkthrough: [[Using BasisTrace From Import To Audit Packet|Using-Gainz-From-Import-To-Audit-Packet]]
+- Detailed walkthrough: [[Using BasisTrace From Import To Audit Packet|Using-BasisTrace-From-Import-To-Audit-Packet]]
 - Guide index: [[Guides|Guides]]
 - Download help: [[Match your release|Docs-And-Website-Publishing]]
 - Current documented version: `0.2.51`
@@ -15,7 +15,7 @@ BasisTrace is a private offline crypto tax review and audit-packet tool. The pub
 ## Start Here
 
 - [Download BasisTrace](https://basistrace.app/download/)
-- [[Using BasisTrace From Import To Audit Packet|Using-Gainz-From-Import-To-Audit-Packet]]
+- [[Using BasisTrace From Import To Audit Packet|Using-BasisTrace-From-Import-To-Audit-Packet]]
 - [How BasisTrace Calculates Basis](https://github.com/salexandert/Gainz/blob/main/docs/how-gainz-calculates-basis.md)
 - [Importer Coverage And Economic Fields](https://github.com/salexandert/Gainz/blob/main/docs/importer-coverage.md)
 - [Support BasisTrace](https://basistrace.app/#donate)

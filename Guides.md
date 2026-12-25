@@ -7,7 +7,7 @@ Use these public guides when you want to move from exchange CSVs to reviewable c
 
 ## Core Flow
 
-- [[Using BasisTrace From Import To Audit Packet|Using-Gainz-From-Import-To-Audit-Packet]]
+- [[Using BasisTrace From Import To Audit Packet|Using-BasisTrace-From-Import-To-Audit-Packet]]
 - [Download BasisTrace](https://basistrace.app/download/)
 - [How BasisTrace Calculates Basis](https://github.com/salexandert/Gainz/blob/main/docs/how-gainz-calculates-basis.md)
 
