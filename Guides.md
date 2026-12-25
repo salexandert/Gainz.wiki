@@ -1,15 +1,15 @@
 <!-- This page is generated from docs/ by scripts/generate_wiki_home.py. -->
 <!-- Update docs/ in the main repository; do not hand-edit this generated wiki page. -->
 <!-- Generated page: Guides.md -->
-# Gainz Guides
+# BasisTrace Guides
 
 Use these public guides when you want to move from exchange CSVs to reviewable crypto tax evidence. The website is the canonical rendered version; this wiki page keeps the same guide set discoverable from GitHub.
 
 ## Core Flow
 
-- [[Using Gainz From Import To Audit Packet|Using-Gainz-From-Import-To-Audit-Packet]]
-- [Download Gainz](https://cryptogainz.store/download/)
-- [How Gainz Calculates Basis](https://github.com/salexandert/Gainz/blob/main/docs/how-gainz-calculates-basis.md)
+- [[Using BasisTrace From Import To Audit Packet|Using-Gainz-From-Import-To-Audit-Packet]]
+- [Download BasisTrace](https://basistrace.app/download/)
+- [How BasisTrace Calculates Basis](https://github.com/salexandert/Gainz/blob/main/docs/how-gainz-calculates-basis.md)
 
 ## Public Guides
 
@@ -23,40 +23,41 @@ Use these public guides when you want to move from exchange CSVs to reviewable c
 - [Current Crypto Holdings Reconciliation](https://github.com/salexandert/Gainz/blob/main/docs/guides/current-holdings-reconciliation.md)
 - [Offline Crypto Tax Software For Private Tax Data](https://github.com/salexandert/Gainz/blob/main/docs/guides/local-crypto-tax-software.md)
 - [Offline Privacy And Evidence Handling](https://github.com/salexandert/Gainz/blob/main/docs/guides/offline-privacy-and-network-transparency.md)
-- [Reset Your Local Gainz Login](https://github.com/salexandert/Gainz/blob/main/docs/guides/local-password-reset.md)
+- [Reset Your Local BasisTrace Login](https://github.com/salexandert/Gainz/blob/main/docs/guides/local-password-reset.md)
+- [Review source records before reconciling crypto](https://github.com/salexandert/Gainz/blob/main/docs/guides/source-record-integrity.md)
 - [Synthetic Crypto Audit Packet Sample](https://github.com/salexandert/Gainz/blob/main/docs/guides/sample-crypto-audit-packet.md)
 - [What To Give Your CPA For Crypto CSV Reconciliation](https://github.com/salexandert/Gainz/blob/main/docs/guides/crypto-cpa-checklist.md)
-- [Windows SmartScreen Warning For Gainz](https://github.com/salexandert/Gainz/blob/main/docs/guides/windows-smartscreen.md)
+- [Windows SmartScreen Warning For BasisTrace](https://github.com/salexandert/Gainz/blob/main/docs/guides/windows-smartscreen.md)
 
 ## Useful Screenshots
 
 ### Guided Reconciliation
 
-![Guided Reconciliation](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-home.png)
+![Guided Reconciliation](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-home.jpg)
 
-Dashboard opens a numbered staged flow with the current task first and detailed counts collapsed by default.
+Start with your first transaction file. The progress line tracks six stages through export.
 
 ### Import
 
-![Import](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-import-manage-data.png)
+![Import](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-import-manage-data.jpg)
 
-Confirm how Gainz interpreted quantity, source gross value, fees, and total cost or net proceeds before continuing.
+Choose a source file or explore the guided workflow with demo data.
 
 ### Reconcile
 
-![Reconcile](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-holdings-accounting.png)
+![Reconcile](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-holdings-accounting.jpg)
 
-Work one holdings or missing-basis gap at a time with numbered steps and a plain-language explanation.
+Enter the balance on the review date or leave it unknown.
 
 ### Professional treatment preview
 
-![Professional treatment preview](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-professional-resolution-preview.png)
+![Professional treatment preview](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-professional-resolution-preview.jpg)
 
 Review source gross value, allocated fee, net proceeds, and exact before/after Form 8949 impact before applying a reversible treatment.
 
 ### Reports and Export readiness
 
-![Reports and Export readiness](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-export-audit-readiness.png)
+![Reports and Export readiness](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-export-audit-readiness.jpg)
 
 Reports and Export summarizes readiness, output location, file generation, and collapsed review details.
 
