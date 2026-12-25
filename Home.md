@@ -6,7 +6,7 @@
 BasisTrace is a private offline crypto tax review and audit-packet tool. The public documentation is maintained in the main repository under `docs/`, published to the website, and mirrored here as generated wiki pages.
 
 - Public website and docs: <https://basistrace.app>
-- Main repository: <https://github.com/salexandert/Gainz>
+- Main repository: <https://github.com/salexandert/BasisTrace>
 - Detailed walkthrough: [[Using BasisTrace From Import To Audit Packet|Using-BasisTrace-From-Import-To-Audit-Packet]]
 - Guide index: [[Guides|Guides]]
 - Download help: [[Match your release|Docs-And-Website-Publishing]]
@@ -16,8 +16,8 @@ BasisTrace is a private offline crypto tax review and audit-packet tool. The pub
 
 - [Download BasisTrace](https://basistrace.app/download/)
 - [[Using BasisTrace From Import To Audit Packet|Using-BasisTrace-From-Import-To-Audit-Packet]]
-- [How BasisTrace Calculates Basis](https://github.com/salexandert/Gainz/blob/main/docs/how-gainz-calculates-basis.md)
-- [Importer Coverage And Economic Fields](https://github.com/salexandert/Gainz/blob/main/docs/importer-coverage.md)
+- [How BasisTrace Calculates Basis](https://github.com/salexandert/BasisTrace/blob/main/docs/how-gainz-calculates-basis.md)
+- [Importer Coverage And Economic Fields](https://github.com/salexandert/BasisTrace/blob/main/docs/importer-coverage.md)
 - [Support BasisTrace](https://basistrace.app/#donate)
 
 ## Visual Product Walkthrough
@@ -26,51 +26,51 @@ These screenshots preview the next interface using synthetic data. Published pac
 
 ### Guided Reconciliation
 
-![Guided Reconciliation](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-home.jpg)
+![Guided Reconciliation](https://raw.githubusercontent.com/salexandert/BasisTrace/main/docs/assets/screenshots/gainz-home.jpg)
 
 Start with your first transaction file. The progress line tracks six stages through export.
 
 ### Import
 
-![Import](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-import-manage-data.jpg)
+![Import](https://raw.githubusercontent.com/salexandert/BasisTrace/main/docs/assets/screenshots/gainz-import-manage-data.jpg)
 
 Choose a source file or explore the guided workflow with demo data.
 
 ### Reconcile
 
-![Reconcile](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-holdings-accounting.jpg)
+![Reconcile](https://raw.githubusercontent.com/salexandert/BasisTrace/main/docs/assets/screenshots/gainz-holdings-accounting.jpg)
 
 Enter the balance on the review date or leave it unknown.
 
 ### Professional treatment preview
 
-![Professional treatment preview](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-professional-resolution-preview.jpg)
+![Professional treatment preview](https://raw.githubusercontent.com/salexandert/BasisTrace/main/docs/assets/screenshots/gainz-professional-resolution-preview.jpg)
 
 Review source gross value, allocated fee, net proceeds, and exact before/after Form 8949 impact before applying a reversible treatment.
 
 ### Reports and Export readiness
 
-![Reports and Export readiness](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-export-audit-readiness.jpg)
+![Reports and Export readiness](https://raw.githubusercontent.com/salexandert/BasisTrace/main/docs/assets/screenshots/gainz-export-audit-readiness.jpg)
 
 Reports and Export summarizes readiness, output location, file generation, and collapsed review details.
 
 ## Guides
 
-- [Cash App Bitcoin Tax CSV Guide](https://github.com/salexandert/Gainz/blob/main/docs/guides/cash-app-bitcoin-tax-csv.md)
-- [Coinbase Convert Crypto Tax Guide](https://github.com/salexandert/Gainz/blob/main/docs/guides/coinbase-convert-crypto-tax.md)
-- [Coinbase Crypto Tax CSV Import Guide](https://github.com/salexandert/Gainz/blob/main/docs/guides/coinbase-crypto-tax-csv.md)
-- [Coinbase Missing Cost Basis Troubleshooting](https://github.com/salexandert/Gainz/blob/main/docs/guides/coinbase-missing-cost-basis.md)
-- [Crypto Cost Basis Learning Path](https://github.com/salexandert/Gainz/blob/main/docs/guides/crypto-cost-basis-learning.md)
-- [Crypto Form 8949 Audit Packet Guide](https://github.com/salexandert/Gainz/blob/main/docs/guides/crypto-form-8949-audit-packet.md)
-- [Crypto Tax Reconciliation Guides](https://github.com/salexandert/Gainz/blob/main/docs/guides/index.md)
-- [Current Crypto Holdings Reconciliation](https://github.com/salexandert/Gainz/blob/main/docs/guides/current-holdings-reconciliation.md)
-- [Offline Crypto Tax Software For Private Tax Data](https://github.com/salexandert/Gainz/blob/main/docs/guides/local-crypto-tax-software.md)
-- [Offline Privacy And Evidence Handling](https://github.com/salexandert/Gainz/blob/main/docs/guides/offline-privacy-and-network-transparency.md)
-- [Reset Your Local BasisTrace Login](https://github.com/salexandert/Gainz/blob/main/docs/guides/local-password-reset.md)
-- [Review source records before reconciling crypto](https://github.com/salexandert/Gainz/blob/main/docs/guides/source-record-integrity.md)
-- [Synthetic Crypto Audit Packet Sample](https://github.com/salexandert/Gainz/blob/main/docs/guides/sample-crypto-audit-packet.md)
-- [What To Give Your CPA For Crypto CSV Reconciliation](https://github.com/salexandert/Gainz/blob/main/docs/guides/crypto-cpa-checklist.md)
-- [Windows SmartScreen Warning For BasisTrace](https://github.com/salexandert/Gainz/blob/main/docs/guides/windows-smartscreen.md)
+- [Cash App Bitcoin Tax CSV Guide](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/cash-app-bitcoin-tax-csv.md)
+- [Coinbase Convert Crypto Tax Guide](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/coinbase-convert-crypto-tax.md)
+- [Coinbase Crypto Tax CSV Import Guide](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/coinbase-crypto-tax-csv.md)
+- [Coinbase Missing Cost Basis Troubleshooting](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/coinbase-missing-cost-basis.md)
+- [Crypto Cost Basis Learning Path](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/crypto-cost-basis-learning.md)
+- [Crypto Form 8949 Audit Packet Guide](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/crypto-form-8949-audit-packet.md)
+- [Crypto Tax Reconciliation Guides](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/index.md)
+- [Current Crypto Holdings Reconciliation](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/current-holdings-reconciliation.md)
+- [Offline Crypto Tax Software For Private Tax Data](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/local-crypto-tax-software.md)
+- [Offline Privacy And Evidence Handling](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/offline-privacy-and-network-transparency.md)
+- [Reset Your Local BasisTrace Login](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/local-password-reset.md)
+- [Review source records before reconciling crypto](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/source-record-integrity.md)
+- [Synthetic Crypto Audit Packet Sample](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/sample-crypto-audit-packet.md)
+- [What To Give Your CPA For Crypto CSV Reconciliation](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/crypto-cpa-checklist.md)
+- [Windows SmartScreen Warning For BasisTrace](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/windows-smartscreen.md)
 
 ## Important
 

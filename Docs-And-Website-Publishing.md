@@ -12,5 +12,5 @@ If a screen looks different, check the version in your extracted VERSION file. W
 ## Public Destinations
 
 - Website: <https://basistrace.app>
-- Repository docs: <https://github.com/salexandert/Gainz/tree/main/docs>
-- Wiki home: <https://github.com/salexandert/Gainz/wiki>
+- Repository docs: <https://github.com/salexandert/BasisTrace/tree/main/docs>
+- Wiki home: <https://github.com/salexandert/BasisTrace/wiki>

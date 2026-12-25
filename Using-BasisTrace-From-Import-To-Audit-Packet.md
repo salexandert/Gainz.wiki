@@ -9,7 +9,7 @@ This walkthrough shows the intended end-to-end BasisTrace workflow. Use the demo
 
 BasisTrace runs locally. Imported files, generated saves, exports, and audit packets stay on your computer unless you choose to share them.
 
-If cost basis is new to you, start with the [crypto cost basis learning path](https://github.com/salexandert/Gainz/blob/main/docs/guides/crypto-cost-basis-learning.md), then return here for the click-by-click BasisTrace flow.
+If cost basis is new to you, start with the [crypto cost basis learning path](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/crypto-cost-basis-learning.md), then return here for the click-by-click BasisTrace flow.
 
 ## 1. Start BasisTrace
 
@@ -27,7 +27,7 @@ http://127.0.0.1:5000/
 
 On first run, BasisTrace asks you to create a local admin account in the browser. The password is hashed into the local database and is not written to a plaintext credentials file.
 
-If you forget the local password, use **Reset Password** in the launcher. BasisTrace returns to the first-run account setup screen and asks you to choose new local credentials; no temporary password is created. The local password gates the browser UI but does not encrypt imported CSVs, XLSX saves, exports, or audit packets. See [Reset Your Local BasisTrace Login](https://github.com/salexandert/Gainz/blob/main/docs/guides/local-password-reset.md).
+If you forget the local password, use **Reset Password** in the launcher. BasisTrace returns to the first-run account setup screen and asks you to choose new local credentials; no temporary password is created. The local password gates the browser UI but does not encrypt imported CSVs, XLSX saves, exports, or audit packets. See [Reset Your Local BasisTrace Login](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/local-password-reset.md).
 
 ## 2. Use Guided Reconciliation
 
@@ -89,7 +89,7 @@ Supported workflows currently include:
 - Kraken and other custom CSVs through Advanced Import / Column Mapping
 - Batch manual transaction entry
 
-See the [importer coverage and economic-fields matrix](https://github.com/salexandert/Gainz/blob/main/docs/importer-coverage.md) for the exact native and mapped fields, fee behavior, and current limitations.
+See the [importer coverage and economic-fields matrix](https://github.com/salexandert/BasisTrace/blob/main/docs/importer-coverage.md) for the exact native and mapped fields, fee behavior, and current limitations.
 
 File names help BasisTrace detect native formats. Use names that include terms such as `cash_app`, `coinbase`, `coinbase_pro`, or `gdax`. Kraken and other formats should use Advanced Import / Column Mapping so you can confirm the header and economic fields explicitly.
 
@@ -97,7 +97,7 @@ BasisTrace also recognizes common column-name variations. For example, headers l
 
 If BasisTrace reports import warnings, review the warning table before relying on generated reports. If BasisTrace flags **Possible overlapping source files**, open **Review data sources and revisions**. BasisTrace flags pairs that look like a full-history export plus a year-specific export, or files with overlapping transaction signatures. If one source duplicates another, remove only the duplicate or overlapping source from current data and keep the original CSV for evidence.
 
-![BasisTrace Import page](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-import-manage-data.jpg)
+![BasisTrace Import page](https://raw.githubusercontent.com/salexandert/BasisTrace/main/docs/assets/screenshots/gainz-import-manage-data.jpg)
 
 ## 4. Add Source-Backed Manual Rows When Needed
 
@@ -105,7 +105,7 @@ If a CSV is missing known buys or sells, open **Add manual rows** on the Import 
 
 Enter as many rows as needed, leave unused rows blank, and submit the batch. BasisTrace saves the batch as one revision and identifies the source as manual entry.
 
-![BasisTrace manual transaction batch entry table](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-manual-batch-entry.jpg)
+![BasisTrace manual transaction batch entry table](https://raw.githubusercontent.com/salexandert/BasisTrace/main/docs/assets/screenshots/gainz-manual-batch-entry.jpg)
 
 For a safe test run, upload:
 
@@ -138,7 +138,7 @@ If the status is `Needs Review`, look for missing buys, missing disposals, sends
 
 If your records show you currently hold only a few assets, use **Bulk Current Holdings**. Enter one row for each asset you still hold, add another row when needed, then let BasisTrace set every other tracked asset to zero in one revision. Review the confirmation before continuing.
 
-![BasisTrace Reconcile holdings walkthrough](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-holdings-accounting.jpg)
+![BasisTrace Reconcile holdings walkthrough](https://raw.githubusercontent.com/salexandert/BasisTrace/main/docs/assets/screenshots/gainz-holdings-accounting.jpg)
 
 ## 6. Review Import Warnings And Source Issues
 
@@ -188,11 +188,11 @@ Repeat for assets with unlinked sales. If a sale still needs earlier basis, open
 
 If acquisition records truly cannot be reconstructed, the professional can choose **Use $0 basis for a conservative full-proceeds gain**. BasisTrace uses documented basis first, then treats only the remaining unsupported quantity as short-term gain with `$0` basis, leaves the unknown acquisition date blank in report rows, and records that the assumption may overstate tax. This action is never automatic and cannot be applied to an inferred group of sends. It is not proof of the missing history or a guarantee of the maximum possible tax liability.
 
-![BasisTrace professional treatment calculation preview](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-professional-resolution-preview.jpg)
+![BasisTrace professional treatment calculation preview](https://raw.githubusercontent.com/salexandert/BasisTrace/main/docs/assets/screenshots/gainz-professional-resolution-preview.jpg)
 
 Use **Portfolio Review** when you need asset-level reconciliation status, current-lot estimates, sales rows, Form 8949 rows, or charts. It leads with the next review item and keeps raw calculation tables under advanced details.
 
-![BasisTrace Stats and Charts advanced review page](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-stats-charts.jpg)
+![BasisTrace Stats and Charts advanced review page](https://raw.githubusercontent.com/salexandert/BasisTrace/main/docs/assets/screenshots/gainz-stats-charts.jpg)
 
 ## 9. Open Reports And Export
 
@@ -218,7 +218,7 @@ Enter a current USD price manually to keep the estimate fully offline. The optio
 
 If the status is `Not ready`, review the listed blockers before using the packet. BasisTrace should tell you whether the blockers are current-holdings gaps, unreviewed import warnings, missing basis before sales, overlapping source files, missing tax evidence, or draft-only research items.
 
-![BasisTrace Reports and Export readiness panel](https://raw.githubusercontent.com/salexandert/Gainz/main/docs/assets/screenshots/gainz-export-audit-readiness.jpg)
+![BasisTrace Reports and Export readiness panel](https://raw.githubusercontent.com/salexandert/BasisTrace/main/docs/assets/screenshots/gainz-export-audit-readiness.jpg)
 
 ## 10. Use The Guided Review Queue
 
