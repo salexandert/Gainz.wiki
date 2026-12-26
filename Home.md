@@ -10,7 +10,7 @@ BasisTrace is a private offline crypto tax review and audit-packet tool. The pub
 - Detailed walkthrough: [[Using BasisTrace From Import To Audit Packet|Using-BasisTrace-From-Import-To-Audit-Packet]]
 - Guide index: [[Guides|Guides]]
 - Download help: [[Match your release|Docs-And-Website-Publishing]]
-- Current documented version: `0.2.54`
+- Current documented version: `0.2.55`
 
 ## Start Here
 
