@@ -10,7 +10,7 @@ BasisTrace is a private offline crypto tax review and audit-packet tool. The pub
 - Detailed walkthrough: [[Using BasisTrace From Import To Audit Packet|Using-BasisTrace-From-Import-To-Audit-Packet]]
 - Guide index: [[Guides|Guides]]
 - Download help: [[Match your release|Docs-And-Website-Publishing]]
-- Current documented version: `0.2.51`
+- Current documented version: `0.2.54`
 
 ## Start Here
 
@@ -61,15 +61,16 @@ Reports and Export summarizes readiness, output location, file generation, and c
 - [Coinbase Convert Crypto Tax Guide](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/coinbase-convert-crypto-tax.md)
 - [Coinbase Crypto Tax CSV Import Guide](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/coinbase-crypto-tax-csv.md)
 - [Coinbase Missing Cost Basis Troubleshooting](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/coinbase-missing-cost-basis.md)
-- [CPA & Enrolled Agent Crypto Intake Checklist — BasisTrace.app](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/crypto-cpa-checklist.md)
+- [CPA & Enrolled Agent Crypto Intake Checklist](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/crypto-cpa-checklist.md)
 - [Crypto Cost Basis Learning Path](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/crypto-cost-basis-learning.md)
 - [Crypto Form 8949 Audit Packet Guide](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/crypto-form-8949-audit-packet.md)
-- [Crypto Tax Milestones & Reconciliation Prep Calendar — BasisTrace.app](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/crypto-tax-milestones.md)
+- [Crypto Tax Milestones & Reconciliation Prep Calendar](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/crypto-tax-milestones.md)
 - [Current Crypto Holdings Reconciliation](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/current-holdings-reconciliation.md)
-- [Fully Offline Crypto Tax Reconciliation With Removable Media — BasisTrace.app](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/fully-offline-removable-media.md)
+- [Fully Offline Crypto Tax Reconciliation With Removable Media](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/fully-offline-removable-media.md)
 - [Legacy GDAX / Coinbase Pro CSV Recovery & Wallet Migration Guide](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/gdax-wallet-migration-recovery.md)
 - [Offline Crypto Tax Software For Private Tax Data](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/local-crypto-tax-software.md)
 - [Offline Privacy And Evidence Handling](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/offline-privacy-and-network-transparency.md)
+- [Optional Local AI](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/optional-local-ai.md)
 - [Reset Your Local BasisTrace Login](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/local-password-reset.md)
 - [Review source records before reconciling crypto](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/source-record-integrity.md)
 - [Synthetic Crypto Audit Packet Sample](https://github.com/salexandert/BasisTrace/blob/main/docs/guides/sample-crypto-audit-packet.md)
